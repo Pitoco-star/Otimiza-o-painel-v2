@@ -1,2 +1,2 @@
 # Otimiza-o-painel-v2
-Painel de otimização super bom
+Optimization Panel | Performance, efficiency, and continuous improvement. Monitor key metrics, identify opportunities, and optimize processes to achieve the best possible results.
